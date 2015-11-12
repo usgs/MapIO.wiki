@@ -28,6 +28,12 @@ mapio.gdal module
     :undoc-members:
     :show-inheritance:
 
+.. autoclass:: mapio.gdal
+   :members:
+   :inherited-members:
+
+
+
 mapio.gmt module
 ----------------
 
